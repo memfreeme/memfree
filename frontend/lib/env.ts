@@ -31,6 +31,7 @@ export const AXIOM_TOKEN = process.env.AXIOM_TOKEN || '';
 
 // Rerank
 export const JINA_KEY = process.env.JINA_KEY || '';
+export const ASSETFEED_API_KEY = process.env.ASSETFEED_API_KEY || '';
 
 // API_TOKEN for vector service
 export const API_TOKEN = process.env.API_TOKEN!;
